@@ -1,0 +1,1 @@
+data = open("C:\\Users\\DELL\\PycharmProjects\\PythonOneLinesCode\\file.txt").read()
